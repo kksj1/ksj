@@ -1,0 +1,26 @@
+{
+  "region": "us",
+  "metrics": {
+    "mape": 19.2,
+    "mae": 2.45,
+    "rmse": 3.18,
+    "nrmse": 0.205
+  },
+  "complexity": {
+    "variance": 1500.0,
+    "std": 38.7,
+    "cv": 0.45,
+    "entropy": 3.8,
+    "autocorr_lag1": 0.65,
+    "outlier_ratio": 0.08,
+    "seasonality_strength": 0.72,
+    "overall_score": 0.58
+  },
+  "model_config": {
+    "name": "transformer",
+    "type": "pretrained",
+    "source": "buildingsbench",
+    "variant": "transformer-m",
+    "freeze_weights": true
+  }
+}
